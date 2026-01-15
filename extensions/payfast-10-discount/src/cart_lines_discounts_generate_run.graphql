@@ -1,0 +1,18 @@
+query CartInput {
+  cart {
+    attribute(key: "_pay_discount") {
+      value
+    }
+    lines {
+      id
+      cost {
+        subtotalAmount {
+          amount
+        }
+      }
+    }
+  }
+  discount {
+    discountClasses
+  }
+}
